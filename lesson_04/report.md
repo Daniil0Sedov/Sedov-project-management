@@ -1,24 +1,24 @@
 # Отчёт. От требований к плану работ
 
-Замените `[[...]]` своими ссылками. Снимки загрузите в `screenshots/`.
+Ссылки на репозиторий, проект и задачи указаны ниже. Снимки загружены в `screenshots/`.
 
-Репозиторий: [[ССЫЛКА_НА_СВОЙ_РЕПОЗИТОРИЙ]]
+Репозиторий: https://github.com/Daniil0Sedov/Sedov-project-management
 
-Проект: [[ССЫЛКА_НА_СВОЙ_ПРОЕКТ]]
+Проект: https://b24-3g5mka.bitrix24.ru/workgroups/group/1/tasks/
 
-Источник требований: [[ССЫЛКА_НА_ЗАДАЧУ_ТЕМЫ_3]]
+Источник требований: https://b24-3g5mka.bitrix24.ru/workgroups/group/1/tasks/task/view/5/
 
-Общая задача: [[ССЫЛКА_НА_ОБЩУЮ_ЗАДАЧУ]]
+Общая задача: https://b24-3g5mka.bitrix24.ru/workgroups/group/1/tasks/task/view/7/
 
-А1: [[ССЫЛКА_НА_А1]]
+А1: https://b24-3g5mka.bitrix24.ru/workgroups/group/1/tasks/task/view/9/
 
-А2: [[ССЫЛКА_НА_А2]]
+А2: https://b24-3g5mka.bitrix24.ru/company/personal/user/1/tasks/task/view/11/
 
-Б: [[ССЫЛКА_НА_Б]]
+Б: https://b24-3g5mka.bitrix24.ru/workgroups/group/1/tasks/task/view/13/
 
-В: [[ССЫЛКА_НА_В]]
+В: https://b24-3g5mka.bitrix24.ru/workgroups/group/1/tasks/task/view/15/
 
-Г: [[ССЫЛКА_НА_Г]]
+Г: https://b24-3g5mka.bitrix24.ru/workgroups/group/1/tasks/task/view/17/
 
 ## Скриншоты
 
